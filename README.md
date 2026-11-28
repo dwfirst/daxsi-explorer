@@ -284,18 +284,7 @@ Dwane Kimbrough (dwfirst)
 - Project: DAXSI-Explorer
 
 ---
-## License
+## License & Dual Licensing
 
-Documentation licensed under CC BY-NC-SA 4.0. Code (if and when added) under MIT or Apache 2.0. Core concept, methodology, and brand identity remain under the author's copyright. See `INTELLECTUAL_PROPERTY.md`.
-
-
-
-
-
-
-
-
-
-
-
-
+Copyright © 2026 **Dwane Kimbrough** (dwfirst). Licensed under **CC BY-NC-SA 4.0**. 
+олный текст лицензии смотрите в файле [LICENSE](LICENSE).
