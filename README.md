@@ -287,4 +287,3 @@ Dwane Kimbrough (dwfirst)
 ## License & Dual Licensing
 
 Copyright © 2026 **Dwane Kimbrough** (dwfirst). Licensed under **CC BY-NC-SA 4.0**. See LICENSE for full terms.
-олный текст лицензии смотрите в файле [LICENSE](LICENSE).
