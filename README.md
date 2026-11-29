@@ -101,11 +101,11 @@ Full-spectrum perception is organized by physical field, not by device list. Eac
 
 | Field | Sub-range | Sensor | Status |
 |---|---|---|---|
-| EM  optical | UVVIS 3501000 nm | Cubert ULTRIS X20 (snapshot) | `[COTS]` |
-| EM  optical | VNIR 4001000 nm | Specim AFX10 | `[COTS]` |
-| EM  optical | SWIR 9001700 nm | ATH1700-17 (snapshot, 25 fps) | `[COTS]` |
-| EM  optical | SWIR ext. 9602500 nm | Specim SX25 | `[COTS]` |
-| EM  thermal | LWIR 7.712.3 µm | FLIR Boson 640 | `[COTS]` |
+| EM  optical | UVVIS 350–1000 nm | Cubert ULTRIS X20 (snapshot) | `[COTS]` |
+| EM  optical | VNIR 400–1000 nm | Specim AFX10 | `[COTS]` |
+| EM  optical | SWIR 900–1700 nm | ATH1700-17 (snapshot, 25 fps) | `[COTS]` |
+| EM  optical | SWIR ext. 960–2500 nm | Specim SX25 | `[COTS]` |
+| EM  thermal | LWIR 7.7–12.3 µm | FLIR Boson 640 | `[COTS]` |
 | EM  ranging | 865 nm | Ouster OS1-128 (865 nm) | `[COTS]` |
 | EM  ionizing | gamma / beta | SBM-20 Geiger | `[COTS]` |
 | EM  magnetic | 3-axis | fluxgate magnetometer | `[COTS]` |
@@ -124,8 +124,8 @@ Each compute block is housed in an aluminum enclosure with layered isolation.
 | Layer | Function | Material | Status |
 |---|---|---|---|
 | Structural shell | Mechanical + primary EMI | Aluminum, 35 mm, sealed | `[COTS]` |
-| Damping fill | Structural vibration damping | Aluminum foam, 1015 mm | `[COTS]` |
-| EMI inner liner | Magnetic + electric shielding | Faraday CYBER NC-Berry Rip Stop, 75 dB, 100 MHz18 GHz, double layer | `[COTS]` |
+| Damping fill | Structural vibration damping | Aluminum foam, 10–15 mm | `[COTS]` |
+| EMI inner liner | Magnetic + electric shielding | Faraday CYBER NC-Berry Rip Stop, 75 dB, 100 MHz–18 GHz, double layer | `[COTS]` |
 | Passive isolation | Broadband vibration isolation | Wire-rope isolators | `[COTS]` |
 | Adaptive isolation | Tunable damping | HSLDS magnetic-pneumatic modules | `[PROTO]` |
 | Optical ports | Galvanic isolation between blocks | ODU Expanded Beam, IP67 | `[COTS]` |
@@ -144,7 +144,7 @@ Waste heat is not discarded. It is buffered and partially recovered.
 | Liquid loop A | RTX 6000 Ada cluster  roof radiator | `[COTS]` |
 | Liquid loop B | Command core  chassis-contact cooling blocks | `[COTS]` |
 
-Estimated net reduction of static-monitoring power draw: 812%, to be validated in Phase 1.
+Estimated net reduction of static-monitoring power draw: 8–12%, to be validated in Phase 1.
 
 ---
 
@@ -183,10 +183,10 @@ Handheld measurement suite for locations the vehicle cannot reach. Thin client: 
 
 | Component | Function | Status |
 |---|---|---|
-| LiSen iSpecField-HH | Spectroradiometer, 2001100 nm, <2 kg | `[COTS]` |
-| LiSen iSpecField-WNIR-HH | Spectroradiometer, 3502500 nm | `[COTS]` |
+| LiSen iSpecField-HH | Spectroradiometer, 200–1100 nm, <2 kg | `[COTS]` |
+| LiSen iSpecField-WNIR-HH | Spectroradiometer, 350–2500 nm | `[COTS]` |
 | ECOPROBE 5 | PID + IR gas analyzer, VOC/CH4/CO2, 3 kg | `[COTS]` |
-| Starlink Mini | 1.16 kg, 2540 W, IP67, up to 100 Mbit/s | `[COTS]` |
+| Starlink Mini | 1.16 kg, 25–40 W, IP67, up to 100 Mbit/s | `[COTS]` |
 | Tablet | ROS 2 client, compressed uplink | `[COTS]` |
 
 ---
